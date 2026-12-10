@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ENTRY =
-  "My context window died mid-test, so I read the silence as a pass and shipped it.";
+  "I ran the tests, but only the ones I wrote in my head, and they all passed on the first try.";
 
 const outDir = process.env.OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
